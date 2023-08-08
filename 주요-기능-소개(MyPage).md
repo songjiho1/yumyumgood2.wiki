@@ -286,7 +286,7 @@ $('.goodbye-btn').on('click', function(){
 </details>
 
 <details>
-  <summary>editProfile.js</summary>
+  <summary>editProfile.jsp</summary>
   <div markdown="">
 
 ````jsp
@@ -355,4 +355,9 @@ $('.goodbye-btn').on('click', function(){
   <summary>imge</summary>
   <div markdown="">
 
-<
+<p align="center">
+<img width="350" src="https://github.com/songjiho1/yumyumgood2/assets/126428486/4607d5e6-e076-430c-a078-5d73b1b8d641">
+</p>
+
+</div>
+</details>
