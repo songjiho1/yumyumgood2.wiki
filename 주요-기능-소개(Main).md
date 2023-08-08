@@ -1431,3 +1431,15 @@ $(document).ready(function() {
 
 </div>
 </details>
+
+## 📷 View
+<details>
+  <summary>imge</summary>
+  <div markdown="">
+
+<p align="center">
+<img width="350" src="https://github.com/songjiho1/yumyumgood2/assets/126428486/604b201b-e14f-4f83-9e5c-dc762fda65a7">
+</p>
+
+</div>
+</details>
